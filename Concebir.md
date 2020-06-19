@@ -2,6 +2,18 @@ Declaración del problema e identificación de la solución
 
 # Psicoactivate.
 
+## Objetivos
+### **General**
+Diseñar una plataforma web que ayude a sensibilizar a la población general sobre los riesgos del consumo de alcohol y sustancias psicoactivas.
+### **Específicos**
+* Analizar las  políticas de prevención ambiental sobre drogas (el control de mejorar el clima y el abordaje integral de los consumos de drogas en el ámbito educativo). 
+* Diseñar una App preventiva en los entornos fomentando la inclusión familiar y amigos de los afectados directos por las sustancias psicoactivas.
+* Desarrollar estrategias para un buen desarrollo de la App. 
+* Brindar una información veraz que sea útil para adoptar posturas personales y cuestionar algunos de los mitos que existen sobre las sustancias.
+* Implementar información útil para evitar riesgos con las drogas y saber qué hacer en una emergencia derivada del abuso de ellas.
+* Implementar foros para la prevención de las drogas (charlas, juegos, preguntas)
+
+
 ## Diagrama de espina de pescado
 ![](https://i.ibb.co/16zP2Sr/Diagrama.png)
 
