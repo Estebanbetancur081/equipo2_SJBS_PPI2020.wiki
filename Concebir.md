@@ -18,6 +18,10 @@ Personas interesadas en el sistema
 Entidades
 * Institución Educativa 
 * Secretaria de educación 
+![](https://i.ibb.co/rbZfqmQ/Captura2.png)
+![](https://i.ibb.co/tBJv17s/Captura.png)
+![](https://i.ibb.co/kXXSQWq/Captura3.png)
+
 
 ## Visión del producto
 Es un proyecto para el público en general que tiene la oportunidad de sensibilizar acerca de las consecuencias que puede traer el consumo de sustancias psicoactivas, y que tiene como nombre “Psicoactivate”. 
