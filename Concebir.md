@@ -12,12 +12,10 @@ El consumo de sustancias psicoactivas es un problema crítico en la sociedad, lo
 Personas interesadas en el sistema
 * Jenny Montoya (Docente)
 * Rossy Mena (Docente)
+* William (Asesor) 
 * Darío Rodríguez (Rector)
 * Alejandro Lizarazo (Coordinador) 
-
-Entidades
-* Institución Educativa 
-* Secretaria de educación 
+ 
 ![](https://i.ibb.co/rbZfqmQ/Captura2.png)
 ![](https://i.ibb.co/tBJv17s/Captura.png)
 ![](https://i.ibb.co/kXXSQWq/Captura3.png)
