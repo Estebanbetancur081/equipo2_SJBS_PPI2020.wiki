@@ -42,4 +42,5 @@ Es un aplicativo con la categoría de salud y bienestar, que beneficiara a toda 
 ![](https://i.ibb.co/4NFdhkW/img-visi-n.png)
  
 ## Validación de 5 usuarios  
+![](https://i.ibb.co/f4gKMWZ/Cuadrante1.png)
 
