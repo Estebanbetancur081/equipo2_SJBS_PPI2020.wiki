@@ -19,7 +19,7 @@ Diseñar una plataforma web que ayude a sensibilizar a la población general sob
 
 ## Declaración de la situación del problema 
 El consumo de sustancias psicoactivas es un problema crítico en la sociedad, lo hace un asunto complejo con serias repercusiones en la salud pública y en lo social ya que los adolescentes son uno de los grupos más vulnerables ante el consumo de estupefacientes. 
-Las causas de este se da por varias situaciones, como por ejemplo la ansiedad, la depresión, el gusto, el querer encajar en un grupo social, por aparentar y muchas veces esto se vuelve una adicción y algo incontrolable. Esto puede tener un efecto muy negativo por que muchos jóvenes están cayendo en estos vicios y pierden el apoyo de sus familias, además esto no solo afecta al que lo consume sino a las personas que lo rodean, y las personas no miden las consecuencias que esto les puede traer para su salud, como enfermedades respiratorias y demás. 
+Las causas de este se da por varias situaciones, como por ejemplo la ansiedad, la depresión, el gusto, el querer encajar en un grupo social, por aparentar y muchas veces esto se vuelve una adicción y algo incontrolable. Esto puede tener un efecto muy negativo porque muchos jóvenes están cayendo en estos vicios y pierden el apoyo de sus familias, además esto no solo afecta al que lo consume sino a las personas que lo rodean, y las personas no miden las consecuencias que esto les puede traer para su salud, como enfermedades respiratorias y demás. 
 
 ## Identificación de los interesados  
 Personas interesadas en el sistema
@@ -43,28 +43,3 @@ Es un aplicativo con la categoría de salud y bienestar, que beneficiara a toda 
  
 ## Validación de 5 usuarios  
 
-<table>
-  <tr>
-    <th>Interesados</th>
-    <th>Necesidades</th>
-    <th>Características del producto</th>
-    <th>Beneficios</th>
-  </tr>
-  <tr>
-    <td>Directivos
-     *Cliente que le interesa mejorar el desempeño de los estudiantes.</td>
-    <td>Mayormente soleado</td>
-    <td>Parcialmente nublado</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>19°C</td>
-    <td>17°C</td>
-    <td>12°C</td>
-  </tr>
-  <tr>
-    <td>E 13 km/h</td>
-    <td>E 11 km/h</td>
-    <td>S 16 km/h</td>
-  </tr>
-</table>
