@@ -36,7 +36,7 @@ Personas interesadas en el sistema
 
 ## Visión del producto
 Es un proyecto para el público en general que tiene la oportunidad de sensibilizar acerca de las consecuencias que puede traer el consumo de sustancias psicoactivas, y que tiene como nombre “Psicoactivate”. 
-Es una página web educativa con la categoría de salud y bienestar, que beneficiara a toda una comunidad, sobre todo a los jóvenes entre los 11 y 17 años de edad, acerca de las consecuencias del consumo de drogas,  permitirá implementar foros para la prevención de las drogas (charlas, juegos, preguntas). A diferencia de otras páginas que quizás incitan al consumo de sustancias alucinógenas en los jóvenes o que no les informan sobre los riegos que esto les puede traer.
+Es un aplicativo con la categoría de salud y bienestar, que beneficiara a toda una comunidad, sobre todo a los jóvenes entre los 11 y 17 años de edad, acerca de las consecuencias del consumo de drogas,  permitirá implementar foros para la prevención de las drogas (charlas, juegos, preguntas). A diferencia de otras páginas que quizás incitan al consumo de sustancias alucinógenas en los jóvenes o que no les informan sobre los riegos que esto les puede traer.
 
 ## Tablero de visión
 ![](https://i.ibb.co/4NFdhkW/img-visi-n.png)
@@ -48,6 +48,7 @@ Es una página web educativa con la categoría de salud y bienestar, que benefic
     <th>Hoy</th>
     <th>Mañana</th>
     <th>Sábado</th>
+    <th>hyj</th>
   </tr>
   <tr>
     <td>Soleado</td>
