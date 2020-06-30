@@ -18,7 +18,8 @@ Diseñar una plataforma web que ayude a sensibilizar a la población general sob
 ![](https://i.ibb.co/16zP2Sr/Diagrama.png)
 
 ## Declaración de la situación del problema 
-El consumo de sustancias psicoactivas es un problema crítico en la sociedad, lo hace un asunto complejo con serias repercusiones en la salud pública y en lo social ya que los adolescentes son uno de los grupos más vulnerables ante el consumo de estupefacientes. Las causas de este se da por varias situaciones, como por ejemplo la ansiedad, la depresión, el gusto, el querer encajar en un grupo, por aparentar y muchas veces esto se vuelve una adicción y algo incontrolable. Esto puede tener un efecto muy negativo ya que muchos jóvenes están cayendo en estos vicios y pierden el apoyo de sus familias, ya que esto no solo afecta al que lo consume sino a las personas que lo rodean, además no miden las consecuencias que esto les puede traer para su salud, como enfermedades respiratorias y demás. 
+El consumo de sustancias psicoactivas es un problema crítico en la sociedad, lo hace un asunto complejo con serias repercusiones en la salud pública y en lo social ya que los adolescentes son uno de los grupos más vulnerables ante el consumo de estupefacientes. 
+Las causas de este se da por varias situaciones, como por ejemplo la ansiedad, la depresión, el gusto, el querer encajar en un grupo social, por aparentar y muchas veces esto se vuelve una adicción y algo incontrolable. Esto puede tener un efecto muy negativo por que muchos jóvenes están cayendo en estos vicios y pierden el apoyo de sus familias, además esto no solo afecta al que lo consume sino a las personas que lo rodean, y las personas no miden las consecuencias que esto les puede traer para su salud, como enfermedades respiratorias y demás. 
 
 ## Identificación de los interesados  
 Personas interesadas en el sistema
