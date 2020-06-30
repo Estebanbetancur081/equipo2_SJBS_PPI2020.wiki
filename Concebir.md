@@ -51,13 +51,8 @@ Es un aplicativo con la categoría de salud y bienestar, que beneficiara a toda 
     <th>Beneficios</th>
   </tr>
   <tr>
-    <td>•	Directivos
-Cliente que le interesa mejorar el desempeño de los estudiantes.
-•	Estudiantes
-Interesados en adquirir conocimientos acerca de las consecuencias que trae el consumo de sustancias psicoactivas, y adoptar posturas personales y cuestionar algunos de los mitos que existen sobre las sustancias.
-•	Profesores
-Crear espacios de estudio con monitores u otros estudiantes, además de dar retroalimentación sobre la plataforma.
-</td>
+    <td>Directivos
+     *Cliente que le interesa mejorar el desempeño de los estudiantes.</td>
     <td>Mayormente soleado</td>
     <td>Parcialmente nublado</td>
     <td></td>
