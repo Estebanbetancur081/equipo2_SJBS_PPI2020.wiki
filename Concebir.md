@@ -45,15 +45,22 @@ Es un aplicativo con la categoría de salud y bienestar, que beneficiara a toda 
 
 <table>
   <tr>
-    <th>Hoy</th>
-    <th>Mañana</th>
-    <th>Sábado</th>
-    <th>hyj</th>
+    <th>Interesados</th>
+    <th>Necesidades</th>
+    <th>Características del producto</th>
+    <th>Beneficios</th>
   </tr>
   <tr>
-    <td>Soleado</td>
+    <td>•	Directivos
+Cliente que le interesa mejorar el desempeño de los estudiantes.
+•	Estudiantes
+Interesados en adquirir conocimientos acerca de las consecuencias que trae el consumo de sustancias psicoactivas, y adoptar posturas personales y cuestionar algunos de los mitos que existen sobre las sustancias.
+•	Profesores
+Crear espacios de estudio con monitores u otros estudiantes, además de dar retroalimentación sobre la plataforma.
+</td>
     <td>Mayormente soleado</td>
     <td>Parcialmente nublado</td>
+    <td></td>
   </tr>
   <tr>
     <td>19°C</td>
