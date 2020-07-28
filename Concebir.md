@@ -44,3 +44,9 @@ Es un aplicativo con la categoría de salud y bienestar, que beneficiara a toda 
 ## Validación de 5 usuarios  
 ![](https://i.ibb.co/f4gKMWZ/Cuadrante1.png)
 
+## Prototipo
+![](https://i.ibb.co/HXFPBBK/1.png)
+![](https://i.ibb.co/0ZfCGTr/2.png)
+![](https://i.ibb.co/9TgMYmp/3.png)
+![](https://i.ibb.co/ZJqbx3b/4.png)
+
