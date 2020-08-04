@@ -6,4 +6,4 @@
 ![](https://i.ibb.co/yYgLdc5/2.png)
 ![](https://i.ibb.co/xmBSSv7/3.png)
 
-## Prototipo de alta fidelidad 
+
