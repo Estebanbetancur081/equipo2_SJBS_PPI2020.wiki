@@ -1,6 +1,15 @@
 ## Mapa historia de usuario 
 ![](https://i.ibb.co/W34Dqz4/historia-de-usuarios.png)
 
+## Historia de usuario y criterios de aceptación
+![](https://i.ibb.co/wMSDsMv/a.png)
+![](https://i.ibb.co/YypdK0M/b.png)
+![](https://i.ibb.co/TRTGDX6/c.png)
+![](https://i.ibb.co/1QfhsVz/d.png)
+![](https://i.ibb.co/LDyf8XP/e.png)
+![](https://i.ibb.co/V9bffkp/f.png)
+![](https://i.ibb.co/7vhMXyH/g.png)
+
 ## Prototipo baja o media fidelidad 
 ![](https://i.ibb.co/ZfCNdrg/1.png)
 ![](https://i.ibb.co/yYgLdc5/2.png)
