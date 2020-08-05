@@ -10,7 +10,11 @@
 ![](https://i.ibb.co/V9bffkp/f.png)
 ![](https://i.ibb.co/7vhMXyH/g.png)
 
-## n
+## Flujo de tareas por funcionalidad
+![](https://i.ibb.co/0Ycy4r2/2.png)
+![](https://i.ibb.co/n6Kx13L/3.png)
+![](https://i.ibb.co/TqxTtys/4.png)
+![](https://i.ibb.co/j8x902k/Captura.png)
 
 ## Prototipo baja o media fidelidad 
 ![](https://i.ibb.co/ZfCNdrg/1.png)
