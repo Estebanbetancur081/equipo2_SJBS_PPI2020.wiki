@@ -24,5 +24,6 @@
 ![](https://i.ibb.co/xmBSSv7/3.png)
 
 ## Validación con 5 usuarios
+![](https://i.ibb.co/j46jfcN/cuadrente-2.png)
 
 
