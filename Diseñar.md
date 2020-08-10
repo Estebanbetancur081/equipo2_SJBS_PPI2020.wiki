@@ -18,6 +18,9 @@
 ![](https://i.ibb.co/vdd6tYr/5.png)
 ![](https://i.ibb.co/LRDjYTS/6.png)
 
+## Cuadro de objetos OOUX
+![](https://i.ibb.co/3vYh2YZ/2.png)
+
 ## Prototipo baja o media fidelidad 
 ![](https://i.ibb.co/ZfCNdrg/1.png)
 ![](https://i.ibb.co/yYgLdc5/2.png)
