@@ -2,13 +2,13 @@
 ![](https://i.ibb.co/W34Dqz4/historia-de-usuarios.png)
 
 ## Historia de usuario y criterios de aceptación
-![](https://i.ibb.co/wMSDsMv/a.png)
-![](https://i.ibb.co/YypdK0M/b.png)
-![](https://i.ibb.co/TRTGDX6/c.png)
-![](https://i.ibb.co/1QfhsVz/d.png)
-![](https://i.ibb.co/LDyf8XP/e.png)
-![](https://i.ibb.co/V9bffkp/f.png)
-![](https://i.ibb.co/7vhMXyH/g.png)
+![](https://i.ibb.co/jv3BNK3/a.png)
+![](https://i.ibb.co/jDqCtS7/b.png)
+![](https://i.ibb.co/RNcv4Hz/c.png)
+![](https://i.ibb.co/YytmPZN/d.png)
+![](https://i.ibb.co/Xb9w7ph/e.png)
+![](https://i.ibb.co/Tb5kmKn/f.png)
+![](https://i.ibb.co/q584V0f/g.png)
 
 ## Flujo de tareas por funcionalidad
 ![](https://i.ibb.co/0Ycy4r2/2.png)
@@ -32,6 +32,6 @@
 ![](https://i.ibb.co/yBPR2h8/Captura3.png)
 
 ## Validación con 5 usuarios
-![](https://i.ibb.co/j46jfcN/cuadrente-2.png)
+![](https://i.ibb.co/58b9CMh/Captura.png)
 
 
