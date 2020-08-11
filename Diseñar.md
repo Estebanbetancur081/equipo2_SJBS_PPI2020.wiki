@@ -26,6 +26,11 @@
 ![](https://i.ibb.co/yYgLdc5/2.png)
 ![](https://i.ibb.co/xmBSSv7/3.png)
 
+## Prototipo de alta fidelidad
+![](https://i.ibb.co/dG8H8bZ/Captura.png)
+![](https://i.ibb.co/x3hfwnX/Captura2.png)
+![](https://i.ibb.co/yBPR2h8/Captura3.png)
+
 ## Validación con 5 usuarios
 ![](https://i.ibb.co/j46jfcN/cuadrente-2.png)
 
