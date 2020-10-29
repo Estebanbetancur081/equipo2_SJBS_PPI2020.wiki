@@ -5,5 +5,5 @@
 ## Diseño del modelo lógico de datos
 ![](https://i.ibb.co/nCzcfMW/2a3ba6d4-ce05-4ea6-aa61-3badf602babb.jpg)
 ## Construcción de la BD haciendo uso de MySQL
-
+https://github.com/Estebanbetancur081/equipo2_SJBS_PPI2020/blob/circleci-project-setup/bd/scriptbd.txt
 ## Construir los servicios principales del backend
