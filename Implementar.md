@@ -5,5 +5,5 @@
 ## Diseño del modelo lógico de datos
 ![entidad relacion](https://user-images.githubusercontent.com/66329332/97634692-26518480-1a04-11eb-8ef3-34857402b131.png)
 ## Construcción de la BD haciendo uso de MySQL
-https://github.com/Estebanbetancur081/equipo2_SJBS_PPI2020/blob/circleci-project-setup/bd/scriptbd.txt
-## Contruir los servicios principales del backend
+
+## Construir los servicios principales del backend
