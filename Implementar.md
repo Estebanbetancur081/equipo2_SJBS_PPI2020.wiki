@@ -4,3 +4,5 @@
 ## Definir los servicios del Backend
 ## Diseño del modelo lógico de datos
 ## Construcción de la BD haciendo uso de MySQL
+https://github.com/Estebanbetancur081/equipo2_SJBS_PPI2020/blob/circleci-project-setup/bd/scriptbd.txt
+## Contruir los servicios principales del backend
